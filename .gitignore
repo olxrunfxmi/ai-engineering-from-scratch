@@ -46,13 +46,15 @@ models/
 checkpoints/
 wandb/
 mlruns/
-*.pt
-*.pth
 *.onnx
-*.safetensors
 *.bin
 *.h5
 .gstack/
 
 .link-cache.json
 .claude/
+
+
+*.pt
+*.pth
+*.safetensors
